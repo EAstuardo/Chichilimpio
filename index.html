@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chihi limpio</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="header-logo">
+                <div class="icon">♻️</div>
+                <div class="header-title">
+                    <h1>Basura Limpia</h1>
+                    <p>Chichicastenango</p>
+                </div>
+            </div>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <button onclick="switchTab('inicio')">🏠 Inicio</button>
+        <button onclick="switchTab('noticias')">📰 Noticias</button>
+        <button onclick="switchTab('talleres')">📅 Talleres</button>
+        <button onclick="switchTab('reciclaje')">♻️ Reciclaje</button>
+        <button onclick="switchTab('recursos')">📚 Recursos</button>
+    </div>
+
+    <main>
+        <!-- Inicio Tab -->
+        <div id="inicio" class="tab-content active">
+            <div class="hero-card">
+                <h2>Calles Limpias</h2>
+                <p>Chichicastenango libre de basura</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Por qué es importante?</h3>
+                <div class="info-item">
+                    <div class="info-icon red">🏥</div>
+                    <div class="info-content">
+                        <h4>Salud Pública</h4>
+                        <p>Previene enfermedades respiratorias y gastrointestinales</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon blue">👥</div>
+                    <div class="info-content">
+                        <h4>Turismo</h4>
+                        <p>Atrae más visitantes y mejora nuestra economía</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon green">🌍</div>
+                    <div class="info-content">
+                        <h4>Medio Ambiente</h4>
+                        <p>Protege nuestros recursos naturales</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="feature-card">
+                    <div class="icon">♻️</div>
+                    <p>Recicla</p>
+                    <span>Separa tus residuos</span>
+                </div>
+                <div class="feature-card blue">
+                    <div class="icon">🗑️</div>
+                    <p>Deposita</p>
+                    <span>Usa los basureros</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Noticias Tab -->
+        <div id="noticias" class="tab-content">
+            <h2 style="font-size: 1.75rem; color: #1f2937; margin-bottom: 1rem;">Noticias</h2>
+            
+            <div class="news-card">
+                <div class="news-header blue">NOTICIAS</div>
+                <div class="news-body">
+                    <h3>Día de Limpieza Exitoso</h3>
+                    <p>La comunidad municipal de Chichicastenango se reunió el viernes pasado para limpiar las calles, parques y espacios públicos del municipio.</p>
+                    <div class="news-footer">
+                        <span class="news-date">25 Oct 2025</span>
+                        <a class="btn-link">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-header green">ACTUALIZACIÓN</div>
+                <div class="news-body">
+                    <h3>Nueva Ruta de Recolección</h3>
+                    <p>Se implementó una nueva ruta de recolección que abarca más zonas del municipio, mejorando la frecuencia del servicio.</p>
+                    <div class="news-footer">
+                        <span class="news-date">20 Oct 2025</span>
+                        <a class="btn-link">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-header purple">EDUCACIÓN</div>
+                <div class="news-body">
+                    <h3>Campaña de Concientización</h3>
+                    <p>Inicia campaña educativa en escuelas sobre la importancia del manejo adecuado de residuos y el reciclaje.</p>
+                    <div class="news-footer">
+                        <span class="news-date">15 Oct 2025</span>
+                        <a class="btn-link">Leer más →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Talleres Tab -->
+        <div id="talleres" class="tab-content">
+            <h2 style="font-size: 1.75rem; color: #1f2937; margin-bottom: 1rem;">Próximos Talleres</h2>
+            
+            <div class="taller-card">
+                <div class="taller-content">
+                    <div class="taller-icon">🌱</div>
+                    <div class="taller-info">
+                        <div class="taller-category">Educación Ambiental</div>
+                        <h3>Taller de Compostaje</h3>
+                        <p>Aprende cómo convertir tu basura en compost para un jardín más saludable. Solo para jóvenes de 15 a 25 años.</p>
+                        <div class="taller-details">📅 5 Nov 2025 • ⏰ 10:00 AM</div>
+                        <div class="taller-details">📍 Centro Comunitario</div>
+                        <button class="btn">Inscribirme</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="taller-card">
+                <div class="taller-content">
+                    <div class="taller-icon">🎨</div>
+                    <div class="taller-info">
+                        <div class="taller-category">Arte y Reciclaje</div>
+                        <h3>Reciclaje Creativo</h3>
+                        <p>Transforma materiales reciclables en objetos útiles y decorativos para tu hogar.</p>
+                        <div class="taller-details">📅 12 Nov 2025 • ⏰ 2:00 PM</div>
+                        <div class="taller-details">📍 Salón Municipal</div>
+                        <button class="btn">Inscribirme</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="taller-card">
+                <div class="taller-content">
+                    <div class="taller-icon">🏠</div>
+                    <div class="taller-info">
+                        <div class="taller-category">Capacitación</div>
+                        <h3>Manejo de Residuos en Casa</h3>
+                        <p>Aprende las mejores prácticas para separar y manejar los residuos en tu hogar.</p>
+                        <div class="taller-details">📅 19 Nov 2025 • ⏰ 4:00 PM</div>
+                        <div class="taller-details">📍 Escuela Central</div>
+                        <button class="btn">Inscribirme</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reciclaje Tab -->
+        <div id="reciclaje" class="tab-content">
+            <div class="hero-card">
+                <h2>Reciclaje de Plásticos</h2>
+                <p>Día de reciclaje en el municipio</p>
+            </div>
+
+            <div class="card">
+                <h3>¿Qué podemos reciclar?</h3>
+                <div class="info-item">
+                    <div class="info-icon blue">🥤</div>
+                    <div class="info-content">
+                        <h4>Plásticos</h4>
+                        <p>Botellas, envases, bolsas limpias</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon yellow">📄</div>
+                    <div class="info-content">
+                        <h4>Papel y Cartón</h4>
+                        <p>Periódicos, cajas, revistas</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">🥫</div>
+                    <div class="info-content">
+                        <h4>Metales</h4>
+                        <p>Latas de aluminio, envases metálicos</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon green">🍾</div>
+                    <div class="info-content">
+                        <h4>Vidrio</h4>
+                        <p>Botellas, frascos limpios</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Beneficios del Reciclaje</h3>
+                <ul class="benefit-list">
+                    <li>Reduce la contaminación ambiental</li>
+                    <li>Ahorra recursos naturales</li>
+                    <li>Disminuye la cantidad de basura</li>
+                    <li>Genera empleos verdes</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Recursos Tab -->
+        <div id="recursos" class="tab-content">
+            <h2 style="font-size: 1.75rem; color: #1f2937; margin-bottom: 1rem;">Recursos para el Municipio</h2>
+            
+            <div class="resource-card">
+                <div>
+                    <span class="resource-badge">PDF</span>
+                    <h3>Guía de Separación de Residuos</h3>
+                    <p>Aprende a clasificar correctamente los diferentes tipos de basura en tu hogar.</p>
+                </div>
+                <div class="resource-arrow">›</div>
+            </div>
+
+            <div class="resource-card">
+                <div>
+                    <span class="resource-badge">Calendario</span>
+                    <h3>Horarios de Recolección</h3>
+                    <p>Consulta los días y horarios en que pasa el camión recolector por tu zona.</p>
+                </div>
+                <div class="resource-arrow">›</div>
+            </div>
+
+            <div class="resource-card">
+                <div>
+                    <span class="resource-badge">Contacto</span>
+                    <h3>Contacto Municipal</h3>
+                    <p>Reporta problemas relacionados con la basura o solicita información adicional.</p>
+                </div>
+                <div class="resource-arrow">›</div>
+            </div>
+
+            <div class="resource-card">
+                <div>
+                    <span class="resource-badge">Video</span>
+                    <h3>Video: Cómo hacer compost</h3>
+                    <p>Tutorial paso a paso para crear tu propio compost casero.</p>
+                </div>
+                <div class="resource-arrow">›</div>
+            </div>
+
+            <div class="contact-card">
+                <h3>¿Necesitas ayuda?</h3>
+                <p>Contáctanos para más información sobre el manejo de residuos</p>
+                <button class="btn">Contactar</button>
+            </div>
+        </div>
+    </main>
+
+    <nav class="bottom-nav">
+        <button class="nav-btn active" onclick="switchTab('inicio')" data-tab="inicio">
+            <div class="icon">🏠</div>
+            <span>Inicio</span>
+        </button>
+        <button class="nav-btn" onclick="switchTab('noticias')" data-tab="noticias">
+            <div class="icon">📰</div>
+            <span>Noticias</span>
+        </button>
+        <button class="nav-btn" onclick="switchTab('talleres')" data-tab="talleres">
+            <div class="icon">📅</div>
+            <span>Talleres</span>
+        </button>
+        <button class="nav-btn" onclick="switchTab('reciclaje')" data-tab="reciclaje">
+            <div class="icon">♻️</div>
+            <span>Reciclaje</span>
+        </button>
+        <button class="nav-btn" onclick="switchTab('recursos')" data-tab="recursos">
+            <div class="icon">📚</div>
+            <span>Recursos</span>
+        </button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
